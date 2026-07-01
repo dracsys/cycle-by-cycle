@@ -1,0 +1,7 @@
+neurodsp
+bycycle
+numpy
+pandas<3
+matplotlib
+h5py
+scipy
